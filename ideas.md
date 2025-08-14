@@ -1,0 +1,2 @@
+- video library for movies
+- MagicMirror2 for calendar
